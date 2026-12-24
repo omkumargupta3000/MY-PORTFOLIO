@@ -33,7 +33,7 @@ HTML is responsible for content and navigation. Each page is a real document, so
 
 ## Project scope
 
-This site features three projects: Mahesh Enterprises, InterviewIQ.AI and TTU Estimator. Project Monitoring System is included in the internship section instead of duplicating it as a fourth featured project. Internship source links are intentionally omitted to avoid drawing attention to internal material. Project pages link to each repository and the separate working public demonstrations. Mahesh uses fictional shop data; InterviewIQ demonstrates rubric scoring using fixed samples rather than live AI; TTU uses fictional editable transport-cost assumptions. None of the demonstrations should be used for real shop records, payments, hiring or company estimates.
+This site features three projects: Mahesh Enterprises, InterviewIQ.AI and TTU Estimator. Project Monitoring System is included in the internship section instead of duplicating it as a fourth featured project. Internship source links are intentionally omitted to avoid drawing attention to internal material. Project pages link to each repository and its public application. Mahesh uses fictional shop data; InterviewIQ opens the full mock interview application with Google sign-in, résumé upload, AI questions and response reports (live credit purchases disabled); TTU uses fictional editable transport-cost assumptions. The sample business data is not suitable for real shop records or company estimates, and InterviewIQ is a practice tool, not a hiring assessment.
 
 ## Deploy
 
