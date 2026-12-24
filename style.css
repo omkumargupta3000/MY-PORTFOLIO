@@ -150,6 +150,19 @@ ul { padding-left: 21px; }
 .process div span, .rubric div span { font-size: 13px; color: var(--muted); }
 .status-note { border-left: 3px solid #498a6d; padding: 11px 13px; margin-top: 17px; background: #edf6f0; font-size: 14px; }
 
+/* STAR project descriptions: compact summaries and readable case studies. */
+.star-summary, .star-story { margin: 12px 0 17px; padding: 0; }
+.star-summary > div, .star-story > div { display: grid; grid-template-columns: 92px minmax(0, 1fr); column-gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--line); }
+.star-summary > div:last-child, .star-story > div:last-child { border-bottom: 0; }
+.star-summary dt, .star-story dt { color: var(--navy); font-weight: 700; }
+.star-summary dd, .star-story dd { margin: 0; color: var(--text); overflow-wrap: anywhere; }
+.star-summary { font-size: 14px; line-height: 1.45; }
+.star-story { font-size: 15px; line-height: 1.65; }
+.star-story > div { grid-template-columns: 104px minmax(0, 1fr); padding: 13px 0; }
+@media (max-width: 580px) {
+  .star-summary > div, .star-story > div { grid-template-columns: 1fr; gap: 3px; padding: 8px 0; }
+}
+
 /* 7. Contact page */
 .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .contact-card { display: flex; gap: 13px; align-items: center; text-decoration: none; color: var(--text); background: white; padding: 17px; border: 1px solid var(--line); border-radius: 8px; min-width: 0; }
